@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 560" width="100%" height="100%" style="background: white; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs><filter id="shadow" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/></filter></defs>
+  <rect width="790" height="560" rx="12" fill="#ffffff"/>
+  <rect x="20" y="20" width="750" height="520" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="20" y="20" width="750" height="56" fill="#1e3a8a"/>
+  <text x="120.0" y="44.0" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">MODIFICADOR</text>
+  <text x="120.0" y="64.0" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">D'ACCÉS</text>
+  <text x="420.0" y="54.0" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">EFECTE</text>
+  <text x="695.0" y="54.0" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">APLICABLE A</text>
+  <line x1="20" y1="76" x2="770" y2="76" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="36" y="140.0" fill="#1e3a8a" font-size="18" font-weight="bold" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">private</text>
+  <text x="234" y="106" font-size="15" xml:space="preserve"><tspan fill="#334155">Restringeix la visibilitat a </tspan></text>
+  <text x="234" y="128" font-size="15" xml:space="preserve"><tspan fill="#b45309" font-weight="bold">l'interior de la classe</tspan><tspan fill="#334155">. Un atribut</tspan></text>
+  <text x="234" y="150" font-size="15" xml:space="preserve"><tspan fill="#334155">o mètode definit com a private només</tspan></text>
+  <text x="234" y="172" font-size="15" xml:space="preserve"><tspan fill="#334155">pot utilitzar-se dins de la seua classe.</tspan></text>
+  <text x="695.0" y="128.0" fill="#334155" font-size="15" text-anchor="middle">Atributs</text>
+  <text x="695.0" y="150.0" fill="#334155" font-size="15" text-anchor="middle">Mètodes</text>
+  <line x1="20" y1="192" x2="770" y2="192" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="36" y="256.0" fill="#1e3a8a" font-size="18" font-weight="bold" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">&lt;sense</text>
+  <text x="36" y="278.0" fill="#1e3a8a" font-size="18" font-weight="bold" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">modificador&gt;</text>
+  <text x="234" y="222" font-size="15" xml:space="preserve"><tspan fill="#334155">Quan no s'especifica cap modificador,</tspan></text>
+  <text x="234" y="244" font-size="15" xml:space="preserve"><tspan fill="#334155">l'element adquireix l'accés per defecte</tspan></text>
+  <text x="234" y="266" font-size="15" xml:space="preserve"><tspan fill="#334155">o </tspan><tspan fill="#1e40af" font-weight="bold" font-style="italic">package-private</tspan><tspan fill="#334155">. Només pot ser</tspan></text>
+  <text x="234" y="288" font-size="15" xml:space="preserve"><tspan fill="#334155">utilitzat per les </tspan><tspan fill="#b45309" font-weight="bold">classes del mateix</tspan></text>
+  <text x="234" y="310" font-size="15" xml:space="preserve"><tspan fill="#b45309" font-weight="bold">paquet</tspan><tspan fill="#334155">.</tspan></text>
+  <text x="695.0" y="244.0" fill="#334155" font-size="15" text-anchor="middle">Classes</text>
+  <text x="695.0" y="266.0" fill="#334155" font-size="15" text-anchor="middle">Atributs</text>
+  <text x="695.0" y="288.0" fill="#334155" font-size="15" text-anchor="middle">Mètodes</text>
+  <line x1="20" y1="330" x2="770" y2="330" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="36" y="394.0" fill="#1e3a8a" font-size="18" font-weight="bold" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">protected</text>
+  <text x="234" y="360" font-size="15" xml:space="preserve"><tspan fill="#334155">S'utilitza en l'herència. L'element pot</tspan></text>
+  <text x="234" y="382" font-size="15" xml:space="preserve"><tspan fill="#334155">ser utilitzat per </tspan><tspan fill="#b45309" font-weight="bold">qualsevol classe del</tspan></text>
+  <text x="234" y="404" font-size="15" xml:space="preserve"><tspan fill="#b45309" font-weight="bold">seu paquet i per qualsevol subclasse</tspan><tspan fill="#334155">,</tspan></text>
+  <text x="234" y="426" font-size="15" xml:space="preserve"><tspan fill="#334155">independentment del paquet on es trobe.</tspan></text>
+  <text x="695.0" y="382.0" fill="#334155" font-size="15" text-anchor="middle">Atributs</text>
+  <text x="695.0" y="404.0" fill="#334155" font-size="15" text-anchor="middle">Mètodes</text>
+  <line x1="20" y1="446" x2="770" y2="446" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="36" y="499.0" fill="#1e3a8a" font-size="18" font-weight="bold" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">public</text>
+  <text x="234" y="476" font-size="15" xml:space="preserve"><tspan fill="#334155">És el nivell màxim de visibilitat.</tspan></text>
+  <text x="234" y="498" font-size="15" xml:space="preserve"><tspan fill="#334155">L'element és visible des de </tspan><tspan fill="#b45309" font-weight="bold">qualsevol</tspan></text>
+  <text x="234" y="520" font-size="15" xml:space="preserve"><tspan fill="#b45309" font-weight="bold">classe</tspan><tspan fill="#334155">.</tspan></text>
+  <text x="695.0" y="476.0" fill="#334155" font-size="15" text-anchor="middle">Classes</text>
+  <text x="695.0" y="498.0" fill="#334155" font-size="15" text-anchor="middle">Atributs</text>
+  <text x="695.0" y="520.0" fill="#334155" font-size="15" text-anchor="middle">Mètodes</text>
+  <line x1="220" y1="20" x2="220" y2="540" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="620" y1="20" x2="620" y2="540" stroke="#94a3b8" stroke-width="1.2"/>
+</svg>

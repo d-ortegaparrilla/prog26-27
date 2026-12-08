@@ -169,7 +169,7 @@ IO.println(Arrays.toString(sub)); // [5, 3, 1]
 Mentre que `Arrays.copyOf()` crea una taula nova, el mètode natiu de baix nivell **`System.arraycopy()`** copia elements entre dues taules que **ja han sigut creades prèviament**:
 
 ```java
-System.arraycopy(origen, posOrigen, destí, posDestí, quantitatElements);
+System.arraycopy(origen, posOrigen, desti, posDesti, quantitatElements);
 ```
 
 ```java

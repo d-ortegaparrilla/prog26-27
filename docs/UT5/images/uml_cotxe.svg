@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 346" width="100%" height="100%" style="background: white; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs><filter id="shadow" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/></filter></defs>
+  <rect width="420" height="346" rx="12" fill="#ffffff"/>
+  <rect x="20" y="20" width="380" height="306" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="20" y="20" width="380" height="52" fill="#fff7ed" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="34" y="54" fill="#1e3a8a" font-size="22" font-weight="bold">Cotxe</text>
+  <line x1="20" y1="214" x2="400" y2="214" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="34" y="104" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#0f172a" font-weight="bold"></tspan><tspan fill="#0f172a">rodes:int</tspan></text>
+  <text x="34" y="134" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#dc2626" font-weight="bold">-</tspan><tspan fill="#0f172a">velocitat:double=0</tspan></text>
+  <text x="34" y="164" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#b45309" font-weight="bold">#</tspan><tspan fill="#0f172a">adreca:String</tspan></text>
+  <text x="34" y="194" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#0f172a" font-weight="bold"></tspan><tspan fill="#0f172a">nom:String</tspan></text>
+  <text x="34" y="246" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#15803d" font-weight="bold">+</tspan><tspan fill="#0f172a">accelerar(double)</tspan></text>
+  <text x="34" y="276" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#15803d" font-weight="bold">+</tspan><tspan fill="#0f172a">frenar(double)</tspan></text>
+  <text x="34" y="306" font-size="18" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#15803d" font-weight="bold">+</tspan><tspan fill="#0f172a">obtindreVelocitat():double</tspan></text>
+</svg>
