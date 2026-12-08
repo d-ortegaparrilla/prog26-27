@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="100%" height="100%" xml:space="preserve" style="background: white; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="120%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.07" />
+    </filter>
+  </defs>
+  <rect width="960" height="600" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <circle cx="42" cy="36" r="13" fill="#1e3a8a"/><text x="42" y="41" fill="#fff" font-size="14" font-weight="bold" text-anchor="middle">1</text>
+  <text x="68" y="42" fill="#0f172a" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">Ordinador[] ord = new Ordinador[4];</text>
+  <text x="40" y="120" fill="#9a3412" font-size="22" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold">ord</text>
+  <rect x="90" y="90" width="125" height="44" rx="4" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#shadow)" />
+  <text x="152" y="118" fill="#1e3a8a" font-size="17" font-style="italic" font-family="Georgia, serif" text-anchor="middle">referència</text>
+  <line x1="215" y1="98" x2="293" y2="80" stroke="#b45309" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+  <g filter="url(#shadow)">
+    <rect x="300" y="68" width="130" height="28" fill="#f1f5f9" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="87" fill="#1e3a8a" font-size="15" font-weight="bold" text-anchor="middle">Ordinador[]</text>
+    <text x="288" y="117" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[0]</text>
+    <rect x="300" y="96" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="117" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+    <text x="288" y="149" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[1]</text>
+    <rect x="300" y="128" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="149" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+    <text x="288" y="181" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[2]</text>
+    <rect x="300" y="160" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="181" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+    <text x="288" y="213" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[3]</text>
+    <rect x="300" y="192" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="213" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+  </g>
+  <text x="480" y="140" fill="#475569" font-size="15">Encara no hi ha cap objecte <tspan font-weight="bold">Ordinador</tspan>:</text>
+  <text x="480" y="164" fill="#475569" font-size="15">l'array només conté referències que valen <tspan font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" fill="#64748b">null</tspan>.</text>
+  <line x1="30" y1="252" x2="930" y2="252" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="6 5" />
+  <circle cx="42" cy="284" r="13" fill="#1e3a8a"/><text x="42" y="289" fill="#fff" font-size="14" font-weight="bold" text-anchor="middle">2</text>
+  <text x="68" y="290" fill="#0f172a" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">ord[0] = new Ordinador("Toshiba", "Intel", "TFT");</text>
+  <text x="68" y="316" fill="#0f172a" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace">ord[1] = new Ordinador("Lenovo", "AMD", "OLED");</text>
+  <text x="40" y="402" fill="#9a3412" font-size="22" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold">ord</text>
+  <rect x="90" y="372" width="125" height="44" rx="4" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#shadow)" />
+  <text x="152" y="400" fill="#1e3a8a" font-size="17" font-style="italic" font-family="Georgia, serif" text-anchor="middle">referència</text>
+  <line x1="215" y1="380" x2="293" y2="362" stroke="#b45309" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+  <g filter="url(#shadow)">
+    <rect x="300" y="350" width="130" height="28" fill="#f1f5f9" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="369" fill="#1e3a8a" font-size="15" font-weight="bold" text-anchor="middle">Ordinador[]</text>
+    <text x="288" y="399" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[0]</text>
+    <rect x="300" y="378" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="399" fill="#1e3a8a" font-size="15" font-style="italic" font-family="Georgia, serif" text-anchor="middle">referència</text>
+    <text x="288" y="431" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[1]</text>
+    <rect x="300" y="410" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="431" fill="#1e3a8a" font-size="15" font-style="italic" font-family="Georgia, serif" text-anchor="middle">referència</text>
+    <text x="288" y="463" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[2]</text>
+    <rect x="300" y="442" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="463" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+    <text x="288" y="495" fill="#9a3412" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="end">ord[3]</text>
+    <rect x="300" y="474" width="130" height="32" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="365" y="495" fill="#94a3b8" font-size="16" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace" font-weight="bold" text-anchor="middle">null</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="560" y="330" width="300" height="30" fill="#f1f5f9" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="710" y="350" fill="#1e3a8a" font-size="15" font-weight="bold" text-anchor="middle">Ordinador</text>
+    <rect x="560" y="360" width="300" height="84" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="576" y="382" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">marca = </tspan><tspan fill="#0d9488" font-weight="bold">"Toshiba"</tspan></text>
+    <text x="576" y="408" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">processador = </tspan><tspan fill="#0d9488" font-weight="bold">"Intel"</tspan></text>
+    <text x="576" y="434" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">pantalla = </tspan><tspan fill="#0d9488" font-weight="bold">"TFT"</tspan></text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="560" y="466" width="300" height="30" fill="#f1f5f9" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="710" y="486" fill="#1e3a8a" font-size="15" font-weight="bold" text-anchor="middle">Ordinador</text>
+    <rect x="560" y="496" width="300" height="84" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8" />
+    <text x="576" y="518" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">marca = </tspan><tspan fill="#0d9488" font-weight="bold">"Lenovo"</tspan></text>
+    <text x="576" y="544" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">processador = </tspan><tspan fill="#0d9488" font-weight="bold">"AMD"</tspan></text>
+    <text x="576" y="570" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'Roboto Mono', Consolas, monospace"><tspan fill="#334155">pantalla = </tspan><tspan fill="#0d9488" font-weight="bold">"OLED"</tspan></text>
+  </g>
+  <line x1="430" y1="394" x2="552" y2="380" stroke="#b45309" stroke-width="2.2" marker-end="url(#arrow-solid)" />
+  <line x1="430" y1="426" x2="552" y2="512" stroke="#b45309" stroke-width="2.2" marker-end="url(#arrow-solid)" />
+</svg>

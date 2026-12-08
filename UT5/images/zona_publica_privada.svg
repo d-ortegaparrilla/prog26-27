@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="100%" height="100%" style="background: white; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e3a8a"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/></marker>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="920" height="340" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Missatges -->
+  <text x="40" y="168" fill="#1e3a8a" font-size="22" font-weight="bold">missatges</text>
+  <line x1="160" y1="132" x2="268" y2="132" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="268" y1="182" x2="160" y2="182" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <!-- Classe (zona pública) -->
+  <rect x="275" y="60" width="290" height="190" rx="26" fill="#ecfeff" stroke="#f59e0b" stroke-width="2.5" filter="url(#shadow)"/>
+  <text x="420" y="108" fill="#1e3a8a" font-size="22" font-weight="bold" text-anchor="middle">Mètodes</text>
+  <!-- Zona privada -->
+  <rect x="355" y="124" width="130" height="44" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.8"/>
+  <text x="420" y="153" fill="#9a3412" font-size="20" font-weight="bold" text-anchor="middle">Atributs</text>
+
+  <!-- Etiqueta zona privada -->
+  <line x1="680" y1="62" x2="490" y2="142" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-red)"/>
+  <text x="690" y="50" fill="#1e3a8a" font-size="20" font-weight="bold">Zona privada</text>
+  <text x="690" y="74" fill="#1e3a8a" font-size="14" font-weight="600">No accessible des de</text>
+  <text x="690" y="92" fill="#1e3a8a" font-size="14" font-weight="600">fora de la classe</text>
+
+  <!-- Etiqueta zona pública -->
+  <line x1="680" y1="262" x2="520" y2="215" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-red)"/>
+  <text x="690" y="262" fill="#1e3a8a" font-size="20" font-weight="bold">Zona pública</text>
+  <text x="690" y="286" fill="#1e3a8a" font-size="14" font-weight="600">Accessible des d'altres classes</text>
+  <text x="690" y="306" fill="#1e3a8a" font-size="14" font-weight="600">Proporciona accés a la</text>
+  <text x="690" y="324" fill="#1e3a8a" font-size="14" font-weight="600">zona privada</text>
+</svg>
