@@ -20,3 +20,20 @@
 .md-grid {
     max-width: 85rem; /* El valor per defecte de Material for MkDocs és de només 61rem */
 }
+
+/* Vídeos incrustats (iframes) responsius en format 16:9 */
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    aspect-ratio: 16 / 9;
+    margin: 1.5em auto;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
